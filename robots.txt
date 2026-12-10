@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zeenaf.com/sitemap.xml
+Sitemap: https://web.zeenaf.com/sitemap.xml

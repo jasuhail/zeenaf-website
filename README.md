@@ -9,10 +9,11 @@ Source for **[web.zeenaf.com](https://web.zeenaf.com)**, the website of Zeenaf: 
 | Path | What it is |
 |---|---|
 | `index.html` | English home page |
+| `privacy.html` | Privacy policy (English, linked from both footers) |
 | `ta/index.html` | Tamil home page |
 | `CNAME` | Custom domain for GitHub Pages (`web.zeenaf.com`) |
 | `sitemap.xml`, `robots.txt` | Search engine files (with `hreflang` links between English and Tamil) |
-| `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` | Site icons |
+| `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` | Site icons (zn logo) |
 | `og-image.png` | Preview image for social sharing |
 | `work-alhayy.jpg`, `work-alhayy-m.jpg` | Portfolio screenshots (desktop and mobile) |
 
